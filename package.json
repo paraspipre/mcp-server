@@ -1,0 +1,38 @@
+{
+  "name": "mcp-resume-server",
+  "version": "1.0.0",
+  "description": "MCP Server Builder - Upload your resume, get an MCP server anyone can query via Claude",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc && cp -r src/public dist/",
+    "start": "node dist/index.js",
+    "dev": "tsc && cp -r src/public dist/ && node dist/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "http://local_proxy@127.0.0.1:25075/git/paraspipre/mcp-server"
+  },
+  "keywords": ["mcp", "resume", "claude"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.0.0",
+    "@types/pdf-parse": "^1.1.5",
+    "@types/uuid": "^10.0.0",
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "pdf-parse": "^2.4.5",
+    "uuid": "^13.0.0"
+  }
+}
